@@ -1,5 +1,5 @@
 # Nebula Shooter – 2D Shooter Game
-
+https://yoshit-k.itch.io/nebula-shooter
 ## About the Project
 
 Nebula Shooter is a 2D shooter game developed using Unity and C# as part of a Game Design and Development course on Coursera.
